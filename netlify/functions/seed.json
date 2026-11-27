@@ -1,32 +1,32 @@
 [
  {
-  "id": "c01-card",
+  "id": "n01-hospital",
   "data": {
-   "title": "Find your guard card and check the dates",
-   "cat": "license",
-   "due": "2026-11-30",
-   "why": "Everything else depends on this card being active. Five minutes to find out where you stand.",
+   "title": "Find out if the hospital hires security without a driver's license",
+   "cat": "job",
+   "due": "2026-12-05",
+   "why": "South Shore University Hospital is about a 5-minute walk away. If its security jobs don't require driving, it could be the easiest commute you'll ever have.",
    "steps": [
-    "Find your security guard registration card and take a photo of both sides",
-    "Put the expiration date in your phone calendar with a reminder 2 months before",
-    "Find any 8-hour annual refresher certificate you have and note the year",
-    "Not sure? Call the state line below and ask if your registration is active"
+    "On Northwell's job site, search \"security\" and filter to Bay Shore",
+    "Open any security posting and look for \"driver's license\" under requirements",
+    "Call the hospital's main line and ask for Security or Human Resources",
+    "Ask: \"Do your security officer positions here require a driver's license, or are there posts that don't involve driving?\" and write down the answer"
    ],
-   "details": "Your registration lasts two years, and New York expects an 8-hour annual refresher each calendar year you hold it. To renew, you need two refreshers inside the two-year window. If the card has expired or you're missing a refresher, that's fixable. It just needs to happen before employers run your license.",
+   "details": "Some hospital security roles involve driving a shuttle or patrol vehicle around the campus, and those usually require a license. Other posts, like the front desk, emergency department entrance, or camera monitoring, often don't. Asking directly saves you from applying to roles you can't take. If they say yes, ask who handles hiring and whether you can apply online.",
    "where": "",
    "links": [
     {
-     "label": "NY training requirements",
-     "url": "https://dos.ny.gov/security-guard-training-requirements"
+     "label": "Northwell jobs",
+     "url": "https://jobs.northwell.edu"
     }
    ],
    "contacts": [
     {
-     "name": "NYS Dept. of State, Security Guard line",
-     "phone": "(518) 474-7569",
-     "hours": "Weekdays 8:45am–4:30pm",
-     "address": "",
-     "source": "https://dos.ny.gov/become-security-guard"
+     "name": "South Shore University Hospital (main line)",
+     "phone": "(631) 968-3000",
+     "hours": "Ask for the Security department or Human Resources",
+     "address": "301 E Main St, Bay Shore",
+     "source": "https://www.vitals.com/hospital/south-shore-university-hospital-adbc0edc-7470-43db-bf8d-c40361ae09e2"
     }
    ],
    "cover": null,
@@ -35,241 +35,35 @@
   }
  },
  {
-  "id": "c02-refresher",
+  "id": "n02-apply10",
   "data": {
-   "title": "Book the 8-hour refresher (if card 1 says you need it)",
-   "cat": "license",
-   "due": "2026-12-02",
-   "why": "Employers check that your training is current. This keeps you hireable on day one.",
-   "steps": [
-    "Pick a class: live online classes run as two 4-hour evenings from home",
-    "Book it and put both evenings in your phone with alarms",
-    "Take the class",
-    "Save the certificate as a PDF and a photo"
-   ],
-   "details": "Online live classes listed for about $80 mean no bus trip. If you'd rather go in person, the state lists approved schools on Long Island. Skip this card if card 1 shows you already did this year's refresher.",
-   "where": "",
-   "links": [
-    {
-     "label": "Online 8-hour annual class",
-     "url": "https://coursehorse.com/online/classes/professional/8-hour-annual-online-in-service-training-for-security-guards"
-    },
-    {
-     "label": "State-approved schools",
-     "url": "https://www.criminaljustice.ny.gov/ops/sgtraining/"
-    }
-   ],
-   "contacts": [],
-   "cover": null,
-   "photos": [],
-   "created": 2
-  }
- },
- {
-  "id": "c03-contact",
-  "data": {
-   "title": "Set up a job email and voicemail",
-   "cat": "life",
-   "due": "2026-12-03",
-   "why": "Recruiters usually call or email once. If they reach a full mailbox or a joke greeting, they move to the next person.",
-   "steps": [
-    "Make a Gmail that's just your first and last name",
-    "Turn on notifications for that email on your phone",
-    "Clear old voicemails so the box isn't full",
-    "Record a plain greeting with your name: \"You've reached [your name], leave a message and I'll call you back.\""
-   ],
-   "details": "Use this email for every application so nothing gets buried. Check it once a day, same time, like when you wake up.",
-   "where": "",
-   "links": [],
-   "contacts": [],
-   "cover": null,
-   "photos": [],
-   "created": 3
-  }
- },
- {
-  "id": "c04-resume",
-  "data": {
-   "title": "Answer 3 questions for the new resume",
+   "title": "Apply to 10 jobs",
    "cat": "job",
-   "due": "2026-12-05",
-   "why": "Your resume is close. Three answers fill the 8-year gap and point it at the jobs you actually want.",
+   "due": "2026-12-06",
+   "why": "Ten applications gives you real odds of a callback. Check one off each time you hit submit.",
    "steps": [
-    "Have you ever worked as a security guard, even briefly? Where and when?",
-    "What have you been doing since 2018? Side work, helping family, anything counts",
-    "Have you done this year's 8-hour refresher?",
-    "Send the answers back and save the new PDF to your phone when it comes back"
+    "Apply #1",
+    "Apply #2",
+    "Apply #3",
+    "Apply #4",
+    "Apply #5",
+    "Apply #6",
+    "Apply #7",
+    "Apply #8",
+    "Apply #9",
+    "Apply #10"
    ],
-   "details": "The updated version will aim at front desk, lobby, gatehouse and camera-monitoring posts, where you're mostly standing or sitting in one place rather than walking rounds.",
-   "where": "",
-   "links": [],
-   "contacts": [],
-   "cover": null,
-   "photos": [],
-   "created": 4
-  }
- },
- {
-  "id": "c05-map",
-  "data": {
-   "title": "Map what's walkable from home",
-   "cat": "job",
-   "due": "2026-12-07",
-   "why": "You live in downtown Bay Shore. Some of the biggest employers around are a short walk away, which matters a lot without a car.",
-   "steps": [
-    "In Google Maps, save Home",
-    "Check walking time to South Shore University Hospital (about 5 min)",
-    "Check walking time to South Shore Mall (about 15–20 min) and the Bay Shore train station (about 10 min)",
-    "Save all three as favorites"
-   ],
-   "details": "Rule of thumb for applying: a walk under 25 minutes or a bus ride under 45. Bus Route 11 goes up to the Hauppauge office parks if you want to widen the search. Check that buses still run when a shift ends, since evening and weekend service is less frequent.",
-   "where": "",
-   "links": [
-    {
-     "label": "Suffolk bus routes & schedules",
-     "url": "https://sctbus.org/Routes-and-Schedules"
-    }
-   ],
-   "contacts": [],
-   "cover": null,
-   "photos": [],
-   "created": 5
-  }
- },
- {
-  "id": "c06-alerts",
-  "data": {
-   "title": "Turn on job alerts (3 searches)",
-   "cat": "job",
-   "due": "2026-12-08",
-   "why": "Let jobs come to your email instead of searching from scratch every day.",
-   "steps": [
-    "On Indeed, search \"security officer\" within 10 miles of Bay Shore and turn on the daily alert",
-    "Do the same for \"front desk security\"",
-    "Do the same for \"security console operator\" (camera and alarm monitoring)",
-    "Make sure the alerts go to your new job email"
-   ],
-   "details": "When you read a posting, look for words like fixed post, front desk, lobby, gatehouse or monitoring. Be careful with roles that say patrol or mobile patrol; those usually mean walking or driving most of the shift.",
+   "details": "Aim for jobs you can walk to or reach by bus without a car. Search for \"security officer\", \"front desk security\" and \"security console operator\" near Bay Shore. Look for fixed post, lobby, front desk or monitoring in the description; posts that say patrol usually mean walking or driving the whole shift. Keep a note on your phone with each company and the date you applied, so you can follow up after a week. Two or three a day gets you there.",
    "where": "",
    "links": [
     {
      "label": "Indeed",
      "url": "https://www.indeed.com"
-    }
-   ],
-   "contacts": [],
-   "cover": null,
-   "photos": [],
-   "created": 6
-  }
- },
- {
-  "id": "c07-apply2",
-  "data": {
-   "title": "Apply to 2 jobs",
-   "cat": "job",
-   "due": "2026-12-11",
-   "why": "Two is the whole goal. Small and done beats big and stuck.",
-   "steps": [
-    "Pick 2 from your alerts that are walkable or a short bus ride",
-    "Apply with your resume",
-    "Write the company and date in a phone note called Applications"
-   ],
-   "details": "If a posting asks for things you don't have, apply anyway if you have the license. Security companies often fill fixed posts with newer guards.",
-   "where": "",
-   "links": [],
-   "contacts": [],
-   "cover": null,
-   "photos": [],
-   "created": 7
-  }
- },
- {
-  "id": "c08-hospital",
-  "data": {
-   "title": "Check the hospital down the street",
-   "cat": "job",
-   "due": "2026-12-15",
-   "why": "South Shore University Hospital is about a 5-minute walk. A job there means no commute at all.",
-   "steps": [
-    "Open Northwell's job site and filter to Bay Shore",
-    "Look for Security Officer, Security Dispatcher, or front desk and greeter roles",
-    "Apply to any that fit, and add them to your Applications note"
-   ],
-   "details": "Hospital security often prefers a year of licensed experience. That's a preference, not a requirement, so it's still worth applying. Dispatcher and front desk roles involve less walking than patrol.",
-   "where": "",
-   "links": [
+    },
     {
      "label": "Northwell jobs",
      "url": "https://jobs.northwell.edu"
-    }
-   ],
-   "contacts": [],
-   "cover": null,
-   "photos": [],
-   "created": 8
-  }
- },
- {
-  "id": "c09-gap",
-  "data": {
-   "title": "Write your answer about the last 8 years",
-   "cat": "skills",
-   "due": "2026-12-16",
-   "why": "This is the question you'll get in every interview. Having two calm sentences ready takes the dread out of it.",
-   "steps": [
-    "Write 2 sentences in your phone notes. Example: \"I stepped away from work for personal reasons. I got my security license because I'm ready for steady work, and I'm available nights and weekends.\"",
-    "Change the wording until it sounds like you",
-    "Say it out loud 3 times",
-    "Also jot short answers for: Why security? What would you do if someone refused to leave?"
-   ],
-   "details": "Keep it short and don't over-explain. Interviewers mostly want to know you're ready now and that you'll show up. Being open to nights, weekends and holidays is a big plus in security, so say it if it's true.",
-   "where": "",
-   "links": [],
-   "contacts": [],
-   "cover": null,
-   "photos": [],
-   "created": 9
-  }
- },
- {
-  "id": "c10-apply3",
-  "data": {
-   "title": "Apply to 3 more jobs",
-   "cat": "job",
-   "due": "2026-12-18",
-   "why": "More applications, more calls back. Keep the streak going.",
-   "steps": [
-    "Apply #1",
-    "Apply #2",
-    "Apply #3",
-    "Add them to your Applications note"
-   ],
-   "details": "If a week has passed since an application, it's fine to call and ask if they received it.",
-   "where": "",
-   "links": [],
-   "contacts": [],
-   "cover": null,
-   "photos": [],
-   "created": 10
-  }
- },
- {
-  "id": "c11-call",
-  "data": {
-   "title": "Call 2 security companies directly",
-   "cat": "job",
-   "due": "2027-01-05",
-   "why": "Security companies have posts that never get posted online. A short call can skip the line.",
-   "steps": [
-    "Pick 2 companies that hire in Bay Shore (links below)",
-    "Call or apply and say: \"I'm a licensed guard in Bay Shore without a car. I'm looking for a fixed post I can walk or bus to.\"",
-    "Ask: \"Is this a standing post or a patrol post?\"",
-    "Write down who you talked to"
-   ],
-   "details": "Allied Universal and Watch Guard 24/7 have both posted Bay Shore openings. Asking about standing versus patrol posts up front saves you from a job that's harder on your body than it needs to be.",
-   "where": "",
-   "links": [
+    },
     {
      "label": "Allied Universal careers",
      "url": "https://securitycareers-aus.icims.com"
@@ -282,102 +76,34 @@
    "contacts": [],
    "cover": null,
    "photos": [],
-   "created": 11
+   "created": 2
   }
  },
  {
-  "id": "c12-kit",
+  "id": "n03-northwell-event",
   "data": {
-   "title": "Put together your interview kit",
-   "cat": "life",
-   "due": "2027-01-07",
-   "why": "When a call comes, you want to say yes to tomorrow without scrambling.",
+   "title": "Register for Northwell's \"Get To Know Northwell Health\" session",
+   "cat": "skills",
+   "due": "2027-01-26",
+   "why": "A free one-hour online session about working at Northwell, the company that runs the hospital near you. You can ask questions directly at the end.",
    "steps": [
-    "Outfit: black pants, plain dark shirt, clean shoes",
-    "Folder: 3 printed resumes, your guard card, your photo ID, your refresher certificate",
-    "Keep the folder by the door",
-    "No interview clothes? Call the One-Stop and ask about their free clothing boutique"
+    "Open the event page and sign up (you may need to make a free Northwell careers profile)",
+    "Check your email for the Zoom link and save it",
+    "Put Tue, Jan 26 at 12:00pm in your phone calendar with an alarm 15 minutes before",
+    "Write down one question to ask, like: \"Are there security or front desk roles that don't require a driver's license?\""
    ],
-   "details": "The library on South Country Road can print resumes if you don't have a printer.",
+   "details": "It's on Zoom, so you can join from home on your phone. They cover Northwell's culture, clinical and non-clinical jobs, and how to search and apply on their careers site, with open Q&A at the end. Security falls under non-clinical roles, so that part and the Q&A are the most useful for you. Sign up early so the link is in your email well before the day.",
    "where": "",
-   "links": [],
-   "contacts": [
+   "links": [
     {
-     "name": "Suffolk County One-Stop Employment Center",
-     "phone": "631-853-6600",
-     "hours": "Weekdays 8:30am–4:30pm",
-     "address": "725 Veterans Memorial Hwy, Building 17, Hauppauge",
-     "source": "https://suffolkcountyny.gov/Labor"
+     "label": "Event page & sign up",
+     "url": "https://jobs.northwell.edu/campaign/get-to-know-northwell-health/"
     }
    ],
-   "cover": null,
-   "photos": [],
-   "created": 12
-  }
- },
- {
-  "id": "c13-apply3b",
-  "data": {
-   "title": "Apply to 3 more jobs",
-   "cat": "job",
-   "due": "2027-01-08",
-   "why": "Back from the holidays. Hiring picks up in January.",
-   "steps": [
-    "Apply #1",
-    "Apply #2",
-    "Apply #3",
-    "Add them to your Applications note"
-   ],
-   "details": "Look back at your note: follow up on anything from December you haven't heard back on.",
-   "where": "",
-   "links": [],
    "contacts": [],
    "cover": null,
    "photos": [],
-   "created": 13
-  }
- },
- {
-  "id": "c14-draw",
-  "data": {
-   "title": "Keep a sketchbook going: one page a week",
-   "cat": "future",
-   "due": "2027-01-31",
-   "why": "Something that's yours, separate from the job hunt. Five years from now you'll have a stack of pages to look back on.",
-   "steps": [
-    "Get a cheap sketchbook and one pen you like",
-    "Draw one page a week, anything: something from your walk, a person, a building",
-    "Write the date in the corner",
-    "At the end of the month, take photos of your pages"
-   ],
-   "details": "No quality bar. The point is the habit of finishing small things, which carries over to everything else on this board.",
-   "where": "",
-   "links": [],
-   "contacts": [],
-   "cover": null,
-   "photos": [],
-   "created": 14
-  }
- },
- {
-  "id": "c15-pay",
-  "data": {
-   "title": "Plan for your first paychecks",
-   "cat": "future",
-   "due": "2027-03-31",
-   "why": "The 5-year change starts with the first few checks. Decide what happens to them before they land.",
-   "steps": [
-    "Open a no-fee checking account and set up direct deposit with your employer",
-    "Set an automatic transfer of a small fixed amount each payday into savings",
-    "Pick one thing the savings is for first (moving out, an emergency cushion, art supplies)"
-   ],
-   "details": "Start small enough that you won't miss it. You can raise the amount once the routine sticks.",
-   "where": "",
-   "links": [],
-   "contacts": [],
-   "cover": null,
-   "photos": [],
-   "created": 15
+   "created": 3
   }
  }
 ]

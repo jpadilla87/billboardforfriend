@@ -68,7 +68,7 @@ async function readAll(prefix) {
 }
 
 // Bump SEED_VERSION when seed.json changes: the next visit replaces all posts and checkmarks with the new set.
-const SEED_VERSION = "2";
+const SEED_VERSION = "3";
 async function seedOnce() {
   const s = board();
   if ((await s.get("meta/seeded")) === SEED_VERSION) return;
