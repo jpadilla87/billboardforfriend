@@ -133,6 +133,8 @@ input[type=text],input[type=password],input[type=date],select,textarea{width:100
 .cheer.go{animation:cheer 1.9s ease forwards}@keyframes cheer{0%{opacity:0;transform:translate(-50%,-50%) scale(.6)}14%{opacity:1;transform:translate(-50%,-50%) scale(1.06)}22%{transform:translate(-50%,-50%) scale(1)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-60%) scale(.98)}}
 @keyframes spin{from{transform:rotate(-180deg) scale(.3)}}
 .hasbar .ov{padding-bottom:80px}.hasbar .pos{display:none}
+.grab{display:none}
+@media(max-width:600px){.grab{display:grid;place-items:center;position:absolute;top:0;left:0;right:0;height:30px;z-index:3;border-radius:16px 16px 0 0;background:linear-gradient(#fffdf8 60%,#fffdf800);touch-action:none;cursor:grab}.grab i{width:44px;height:5px;border-radius:3px;background:#0000002e}.modal{padding-top:34px}.stage.dragging{transition:none!important}}
 @media(max-width:600px){@keyframes popIn{from{opacity:0;transform:translateY(60px)}}@keyframes popOut{to{opacity:0;transform:translateY(60px)}}.board{padding:30px 14px}.two{grid-template-columns:minmax(0,1fr)}.ov{padding:8px;align-items:end}.modal{max-height:88vh}.bar span{font-size:14px}.bb .lg{display:none}}
 @media(min-width:601px){.bb .sm{display:none}}
 @media(min-width:861px){.swipehint{display:none}}
@@ -144,7 +146,7 @@ input[type=text],input[type=password],input[type=date],select,textarea{width:100
   <p class="status" id="status" role="status"></p>
   <div id="view"></div>
 </div></main>
-<div class="ov" id="ov" hidden><div class="stage" id="stage"><button class="navbtn p" id="prev" aria-label="Previous post"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"></div><button class="navbtn n" id="next" aria-label="Next post"><svg width="22" height="22" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><p class="pos" id="pos"></p></div></div>
+<div class="ov" id="ov" hidden><div class="stage" id="stage"><button class="navbtn p" id="prev" aria-label="Previous post"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="grab" id="grab" aria-hidden="true"><i></i></div><div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"></div><button class="navbtn n" id="next" aria-label="Next post"><svg width="22" height="22" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><p class="pos" id="pos"></p></div></div>
 <div class="bar" id="bar" hidden role="region" aria-label="Unsaved changes"><span id="barmsg"></span><div><button class="bb" data-discard>Discard</button><button class="bb go" data-savechecks><span class="lg">Save changes</span><span class="sm">Save</span></button></div></div>
 <div class="toast" id="toast" hidden aria-live="polite"></div>
 <div class="cheer" id="cheer" hidden role="status"><svg width="54" height="54" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.6 7.4L20 10l-7.4 2.6L10 20l-2.6-7.4L0 10l7.4-2.6z" fill="#f5c02e"/></svg><b>Card complete!</b><span id="cheersub"></span></div>
@@ -333,6 +335,21 @@ document.addEventListener('submit',e=>{e.preventDefault();const id=e.target.id;
   if(id==='qf'){const data=readForm();if(!data.title)return;sfx('complete');(async()=>{try{await postJSON('quests',{upserts:[{data:{...data,created:Date.now()}}]});formImgs=null;await refresh();location.hash='board';toast('Posted to the board')}catch(err){if(err.status===401)lockOut();else toast("Couldn't save. Try again.")}})()}});
 $('#ov').addEventListener('click',e=>{if(e.target.id==='ov'||e.target.id==='stage'){sfx('close');closeM()}});
 let sx=null,sy=0;
+// Pull-down to close (phones): drag the handle, or drag down when the post is scrolled to the top.
+let dg=null;
+const stageEl=$('#stage'),ovEl=$('#ov');
+function dismissNow(){openId=null;mode=null;formImgs=view()==='add'?formImgs:null;clearTimeout(closeT);ovEl.hidden=true;ovEl.classList.remove('opening','closing');ovEl.style.background='';stageEl.style.transform='';stageEl.style.transition='';stageEl.classList.remove('dragging')}
+stageEl.addEventListener('touchstart',e=>{if(e.touches.length>1||!mode||innerWidth>600){dg=null;return}const onGrab=!!e.target.closest('#grab');
+  if(!onGrab&&(mode!=='read'||e.target.closest('.carousel,input,textarea,select')||$('#modal').scrollTop>0)){dg=null;return}
+  const t=e.touches[0];dg={y0:t.clientY,x0:t.clientX,t0:performance.now(),on:false,dy:0,grab:onGrab}},{passive:true});
+stageEl.addEventListener('touchmove',e=>{if(!dg)return;const t=e.touches[0],dy=t.clientY-dg.y0,dx=t.clientX-dg.x0;
+  if(!dg.on){if(Math.abs(dy)<8&&Math.abs(dx)<8)return;if(dy>0&&Math.abs(dy)>Math.abs(dx)&&(dg.grab||$('#modal').scrollTop<=0)){dg.on=true;sx=null;stageEl.classList.add('dragging')}else{dg=null;return}}
+  e.preventDefault();dg.dy=Math.max(0,dy);stageEl.style.transform=`translateY(${dg.dy}px)`;ovEl.style.background=`rgba(0,0,0,${Math.max(.1,.67-dg.dy/600)})`},{passive:false});
+stageEl.addEventListener('touchend',()=>{if(!dg||!dg.on){dg=null;return}const v=dg.dy/Math.max(1,performance.now()-dg.t0),far=dg.dy>110||v>.6;stageEl.classList.remove('dragging');
+  stageEl.style.transition='transform .22s cubic-bezier(.2,.8,.3,1)';
+  if(far){sfx('close');stageEl.style.transform='translateY(100%)';ovEl.style.transition='background .22s';ovEl.style.background='rgba(0,0,0,0)';setTimeout(()=>{ovEl.style.transition='';dismissNow()},220)}
+  else{stageEl.style.transform='';ovEl.style.background='';setTimeout(()=>{stageEl.style.transition=''},230)}dg=null});
+stageEl.addEventListener('touchcancel',()=>{if(dg&&dg.on){stageEl.classList.remove('dragging');stageEl.style.transform='';ovEl.style.background=''}dg=null});
 $('#ov').addEventListener('touchstart',e=>{if(mode!=='read'||e.target.closest('.carousel')||e.touches.length>1){sx=null;return}sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
 $('#ov').addEventListener('touchend',e=>{if(sx===null)return;const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;sx=null;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)go(dx<0?1:-1)},{passive:true});
 addEventListener('hashchange',()=>{closeM();formImgs=null;render()});
